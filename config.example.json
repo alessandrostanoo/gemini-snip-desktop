@@ -1,0 +1,36 @@
+{
+  "gemini_keys": [],
+  "modello_principale": "gemini-3.1-pro-preview",
+  "modelli_fallback": [
+    "gemini-3.8-flash",
+    "gemini-3-flash-preview",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-flash-lite-latest"
+  ],
+  "abilita_riquadro": true,
+  "auto_mostra_su_risposta": false,
+  "hotkey_screenshot": "alt+q",
+  "hotkey_testo": "alt+w",
+  "hotkey_screenshot_solo_riquadro": "alt+a",
+  "hotkey_testo_solo_riquadro": "alt+e",
+  "hotkey_mostra_riquadro": "alt+s",
+  "tasto_uscita": "f12",
+  "riquadro": {
+    "abilitato": true,
+    "trasparenza": 0.85,
+    "larghezza_max": 280,
+    "posizione_x": 25,
+    "posizione_y": 25,
+    "auto_nascondi_sec": 5,
+    "colore_sfondo": "#111113",
+    "colore_testo": "#f4f4f5",
+    "colore_bordo": "#27272a",
+    "font_family": "Consolas",
+    "font_size": 11
+  },
+  "http_timeout_sec": 15,
+  "cooldown_429_sec": 60,
+  "salva_screenshot": false,
+  "livello_log": "DEBUG"
+}

@@ -1,0 +1,6 @@
+config.json
+.env*
+logs/
+*.log
+__pycache__/
+*.lock
